@@ -1,0 +1,14 @@
+{
+  "auth": {
+    "login": "Login",
+    "profile": "Profile"
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "analytics": "Analytics",
+    "workspace": "Workspace"
+  },
+  "fallback": {
+    "title": "Fallback Pages"
+  }
+}
